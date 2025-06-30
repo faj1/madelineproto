@@ -62,7 +62,7 @@
         "danog/telegram-entities": "^1.0.4",
         "danog/better-prometheus": "^0.1.1",
         "amphp/http-server": "^3.3.1",
-        "danog/tg-dialog-id": "^1.1.0"
+        "danog/tg-dialog-id": "^1.1.0 || ^2.0.0"
     },
     "require-dev": {
         "ext-ctype": "*",
